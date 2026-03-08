@@ -1,7 +1,5 @@
 <?php
 // Q1 変数と文字列
-// $name = '「福島」';
-// echo "私の名前は $name です。\n";
 $name = '「福島」';
 echo '私の名前は' . $name . 'です。'. "\n";
 
@@ -29,16 +27,6 @@ if ($device === 'mac') {
 if ($device !== 'windows' && $device !== 'mac') {
   echo 'どちらでもありません。';
 }
-
-// $device = 'windows';
-
-// if($device === 'windows') {
-//   echo '使用OSは、windowsです。';
-// } elseif ($device === 'mac') {
-//   echo '使用OSは、macです。';
-// } else {
-//   echo 'どちらでもありません。';
-// // }
 
 // Q5 条件分岐-2 三項演算子
 
